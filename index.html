@@ -1,0 +1,48 @@
+<html>
+<head>
+    <title>Employee Registration</title>
+</head>
+
+<body>
+
+    <h2>Employee Registration Form</h2>
+
+    <form action="insert.jsp" method="post">
+
+        Employee ID:
+        <input type="number" name="empid" required>
+        <br><br>
+
+        Employee Name:
+        <input type="text" name="empname" required>
+        <br><br>
+
+        Department:
+        <select name="department">
+            <option>Software</option>
+            <option>HR</option>
+            <option>Finance</option>
+            <option>Marketing</option>
+        </select>
+        <br><br>
+
+        Salary:
+        <input type="number" name="salary" required>
+        <br><br>
+
+        Email:
+        <input type="email" name="email" required>
+        <br><br>
+
+        <input type="submit" value="Register">
+
+        <input type="reset" value="Clear">
+
+    </form>
+
+    <br>
+
+    <a href="view.jsp">View Employees</a>
+
+</body>
+</html>
